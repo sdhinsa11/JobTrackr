@@ -21,6 +21,12 @@ nodemon - development tool that watches when changes are being made and restarts
 Package.json - is the configuration/blueprint of the application, contains all the dependencies and scripts and other variables so if someone cloned the project they would download all the necessities and package-lock.json is there so it works across different machines and node_modules contains all the packages we installed 
 
 
+app.js: main API set up, handle all the different routes and api calls and such 
+server.js: starts the server, when the api should run 
+
+split them up so testing can call app.js without calling the server and after this server.js will barely change 
+
+
 Challenges faced:
 
 
