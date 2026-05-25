@@ -16,6 +16,9 @@ Node - creates servers
 Express - backend framework (gives routing, middleware, request and response handling, APIs, etc), helps organize the logic more neatly
 CORS - helps communicate the front and backend, because wihtout it will be blocked but with it, it's useful
 Dotenv - helps use environment variables 
+PG - to access postgres 
+nodemon - development tool that watches when changes are being made and restarts them automatically, but only while developing not in production
+Package.json - is the configuration/blueprint of the application, contains all the dependencies and scripts and other variables so if someone cloned the project they would download all the necessities and package-lock.json is there so it works across different machines and node_modules contains all the packages we installed 
 
 
 Challenges faced:
